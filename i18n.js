@@ -13,7 +13,10 @@ var STRINGS = {
         "nightOff": "Disable night mode",
         "nightUnavailableTitle": "Night mode unavailable",
         "nightUnavailableBody": "Night Color is not available on this system.",
-        "unknownDevice": "Unknown device"
+        "unknownDevice": "Unknown device",
+        "volume": "Volume",
+        "microphone": "Microphone",
+        "brightness": "Brightness"
     },
     "ru": {
         "pluginName": "Caelestia OSD Controls",
@@ -25,7 +28,10 @@ var STRINGS = {
         "nightOff": "Выключить ночной режим",
         "nightUnavailableTitle": "Ночной режим недоступен",
         "nightUnavailableBody": "Night Color недоступен в этой системе.",
-        "unknownDevice": "Неизвестное устройство"
+        "unknownDevice": "Неизвестное устройство",
+        "volume": "Громкость",
+        "microphone": "Микрофон",
+        "brightness": "Яркость"
     },
     "uk": {
         "pluginName": "Caelestia OSD Controls",
@@ -37,7 +43,10 @@ var STRINGS = {
         "nightOff": "Вимкнути нічний режим",
         "nightUnavailableTitle": "Нічний режим недоступний",
         "nightUnavailableBody": "Night Color недоступний у цій системі.",
-        "unknownDevice": "Невідомий пристрій"
+        "unknownDevice": "Невідомий пристрій",
+        "volume": "Гучність",
+        "microphone": "Мікрофон",
+        "brightness": "Яскравість"
     },
     "be": {
         "pluginName": "Caelestia OSD Controls",
@@ -49,7 +58,10 @@ var STRINGS = {
         "nightOff": "Выключыць начны рэжым",
         "nightUnavailableTitle": "Начны рэжым недаступны",
         "nightUnavailableBody": "Night Color недаступны ў гэтай сістэме.",
-        "unknownDevice": "Невядомая прылада"
+        "unknownDevice": "Невядомая прылада",
+        "volume": "Гучнасць",
+        "microphone": "Мікрафон",
+        "brightness": "Яркасць"
     },
     "de": {
         "pluginName": "Caelestia OSD Controls",
@@ -61,7 +73,10 @@ var STRINGS = {
         "nightOff": "Nachtmodus deaktivieren",
         "nightUnavailableTitle": "Nachtmodus nicht verfügbar",
         "nightUnavailableBody": "Night Color ist auf diesem System nicht verfügbar.",
-        "unknownDevice": "Unbekanntes Gerät"
+        "unknownDevice": "Unbekanntes Gerät",
+        "volume": "Lautstärke",
+        "microphone": "Mikrofon",
+        "brightness": "Helligkeit"
     },
     "fr": {
         "pluginName": "Caelestia OSD Controls",
@@ -73,7 +88,10 @@ var STRINGS = {
         "nightOff": "Désactiver le mode nuit",
         "nightUnavailableTitle": "Mode nuit indisponible",
         "nightUnavailableBody": "Night Color n’est pas disponible sur ce système.",
-        "unknownDevice": "Périphérique inconnu"
+        "unknownDevice": "Périphérique inconnu",
+        "volume": "Volume",
+        "microphone": "Microphone",
+        "brightness": "Luminosité"
     },
     "es": {
         "pluginName": "Caelestia OSD Controls",
@@ -85,7 +103,10 @@ var STRINGS = {
         "nightOff": "Desactivar el modo nocturno",
         "nightUnavailableTitle": "Modo nocturno no disponible",
         "nightUnavailableBody": "Night Color no está disponible en este sistema.",
-        "unknownDevice": "Dispositivo desconocido"
+        "unknownDevice": "Dispositivo desconocido",
+        "volume": "Volumen",
+        "microphone": "Micrófono",
+        "brightness": "Brillo"
     },
     "it": {
         "pluginName": "Caelestia OSD Controls",
@@ -97,7 +118,10 @@ var STRINGS = {
         "nightOff": "Disattiva la modalità notte",
         "nightUnavailableTitle": "Modalità notte non disponibile",
         "nightUnavailableBody": "Night Color non è disponibile su questo sistema.",
-        "unknownDevice": "Dispositivo sconosciuto"
+        "unknownDevice": "Dispositivo sconosciuto",
+        "volume": "Volume",
+        "microphone": "Microfono",
+        "brightness": "Luminosità"
     },
     "pt": {
         "pluginName": "Caelestia OSD Controls",
@@ -109,7 +133,10 @@ var STRINGS = {
         "nightOff": "Desativar o modo noturno",
         "nightUnavailableTitle": "Modo noturno indisponível",
         "nightUnavailableBody": "O Night Color não está disponível neste sistema.",
-        "unknownDevice": "Dispositivo desconhecido"
+        "unknownDevice": "Dispositivo desconhecido",
+        "volume": "Volume",
+        "microphone": "Microfone",
+        "brightness": "Brilho"
     },
     "pt_BR": {
         "pluginName": "Caelestia OSD Controls",
@@ -121,7 +148,10 @@ var STRINGS = {
         "nightOff": "Desativar o modo noturno",
         "nightUnavailableTitle": "Modo noturno indisponível",
         "nightUnavailableBody": "O Night Color não está disponível neste sistema.",
-        "unknownDevice": "Dispositivo desconhecido"
+        "unknownDevice": "Dispositivo desconhecido",
+        "volume": "Volume",
+        "microphone": "Microfone",
+        "brightness": "Brilho"
     },
     "nl": {
         "pluginName": "Caelestia OSD Controls",
@@ -133,7 +163,10 @@ var STRINGS = {
         "nightOff": "Nachtmodus uitschakelen",
         "nightUnavailableTitle": "Nachtmodus niet beschikbaar",
         "nightUnavailableBody": "Night Color is niet beschikbaar op dit systeem.",
-        "unknownDevice": "Onbekend apparaat"
+        "unknownDevice": "Onbekend apparaat",
+        "volume": "Volume",
+        "microphone": "Microfoon",
+        "brightness": "Helderheid"
     },
     "pl": {
         "pluginName": "Caelestia OSD Controls",
@@ -145,7 +178,10 @@ var STRINGS = {
         "nightOff": "Wyłącz tryb nocny",
         "nightUnavailableTitle": "Tryb nocny niedostępny",
         "nightUnavailableBody": "Night Color nie jest dostępny w tym systemie.",
-        "unknownDevice": "Nieznane urządzenie"
+        "unknownDevice": "Nieznane urządzenie",
+        "volume": "Głośność",
+        "microphone": "Mikrofon",
+        "brightness": "Jasność"
     },
     "cs": {
         "pluginName": "Caelestia OSD Controls",
@@ -157,7 +193,10 @@ var STRINGS = {
         "nightOff": "Vypnout noční režim",
         "nightUnavailableTitle": "Noční režim není dostupný",
         "nightUnavailableBody": "Night Color není v tomto systému dostupný.",
-        "unknownDevice": "Neznámé zařízení"
+        "unknownDevice": "Neznámé zařízení",
+        "volume": "Hlasitost",
+        "microphone": "Mikrofon",
+        "brightness": "Jas"
     },
     "sk": {
         "pluginName": "Caelestia OSD Controls",
@@ -169,7 +208,10 @@ var STRINGS = {
         "nightOff": "Vypnúť nočný režim",
         "nightUnavailableTitle": "Nočný režim nie je dostupný",
         "nightUnavailableBody": "Night Color nie je v tomto systéme dostupný.",
-        "unknownDevice": "Neznáme zariadenie"
+        "unknownDevice": "Neznáme zariadenie",
+        "volume": "Hlasitosť",
+        "microphone": "Mikrofón",
+        "brightness": "Jas"
     },
     "hu": {
         "pluginName": "Caelestia OSD Controls",
@@ -181,7 +223,10 @@ var STRINGS = {
         "nightOff": "Éjszakai mód kikapcsolása",
         "nightUnavailableTitle": "Az éjszakai mód nem érhető el",
         "nightUnavailableBody": "A Night Color nem érhető el ezen a rendszeren.",
-        "unknownDevice": "Ismeretlen eszköz"
+        "unknownDevice": "Ismeretlen eszköz",
+        "volume": "Hangerő",
+        "microphone": "Mikrofon",
+        "brightness": "Fényerő"
     },
     "ro": {
         "pluginName": "Caelestia OSD Controls",
@@ -193,7 +238,10 @@ var STRINGS = {
         "nightOff": "Dezactivează modul nocturn",
         "nightUnavailableTitle": "Modul nocturn indisponibil",
         "nightUnavailableBody": "Night Color nu este disponibil pe acest sistem.",
-        "unknownDevice": "Dispozitiv necunoscut"
+        "unknownDevice": "Dispozitiv necunoscut",
+        "volume": "Volum",
+        "microphone": "Microfon",
+        "brightness": "Luminozitate"
     },
     "bg": {
         "pluginName": "Caelestia OSD Controls",
@@ -205,7 +253,10 @@ var STRINGS = {
         "nightOff": "Изключване на нощен режим",
         "nightUnavailableTitle": "Нощният режим не е наличен",
         "nightUnavailableBody": "Night Color не е наличен в тази система.",
-        "unknownDevice": "Неизвестно устройство"
+        "unknownDevice": "Неизвестно устройство",
+        "volume": "Сила на звука",
+        "microphone": "Микрофон",
+        "brightness": "Яркост"
     },
     "el": {
         "pluginName": "Caelestia OSD Controls",
@@ -217,7 +268,10 @@ var STRINGS = {
         "nightOff": "Απενεργοποίηση νυχτερινής λειτουργίας",
         "nightUnavailableTitle": "Η νυχτερινή λειτουργία δεν είναι διαθέσιμη",
         "nightUnavailableBody": "Το Night Color δεν είναι διαθέσιμο σε αυτό το σύστημα.",
-        "unknownDevice": "Άγνωστη συσκευή"
+        "unknownDevice": "Άγνωστη συσκευή",
+        "volume": "Ένταση",
+        "microphone": "Μικρόφωνο",
+        "brightness": "Φωτεινότητα"
     },
     "tr": {
         "pluginName": "Caelestia OSD Controls",
@@ -229,7 +283,10 @@ var STRINGS = {
         "nightOff": "Gece modunu kapat",
         "nightUnavailableTitle": "Gece modu kullanılamıyor",
         "nightUnavailableBody": "Night Color bu sistemde kullanılamıyor.",
-        "unknownDevice": "Bilinmeyen aygıt"
+        "unknownDevice": "Bilinmeyen aygıt",
+        "volume": "Ses düzeyi",
+        "microphone": "Mikrofon",
+        "brightness": "Parlaklık"
     },
     "sv": {
         "pluginName": "Caelestia OSD Controls",
@@ -241,7 +298,10 @@ var STRINGS = {
         "nightOff": "Inaktivera nattläge",
         "nightUnavailableTitle": "Nattläge är inte tillgängligt",
         "nightUnavailableBody": "Night Color är inte tillgängligt på det här systemet.",
-        "unknownDevice": "Okänd enhet"
+        "unknownDevice": "Okänd enhet",
+        "volume": "Volym",
+        "microphone": "Mikrofon",
+        "brightness": "Ljusstyrka"
     },
     "da": {
         "pluginName": "Caelestia OSD Controls",
@@ -253,7 +313,10 @@ var STRINGS = {
         "nightOff": "Deaktivér nattilstand",
         "nightUnavailableTitle": "Nattilstand er ikke tilgængelig",
         "nightUnavailableBody": "Night Color er ikke tilgængelig på dette system.",
-        "unknownDevice": "Ukendt enhed"
+        "unknownDevice": "Ukendt enhed",
+        "volume": "Lydstyrke",
+        "microphone": "Mikrofon",
+        "brightness": "Lysstyrke"
     },
     "nb": {
         "pluginName": "Caelestia OSD Controls",
@@ -265,7 +328,10 @@ var STRINGS = {
         "nightOff": "Deaktiver nattmodus",
         "nightUnavailableTitle": "Nattmodus er ikke tilgjengelig",
         "nightUnavailableBody": "Night Color er ikke tilgjengelig på dette systemet.",
-        "unknownDevice": "Ukjent enhet"
+        "unknownDevice": "Ukjent enhet",
+        "volume": "Volum",
+        "microphone": "Mikrofon",
+        "brightness": "Lysstyrke"
     },
     "fi": {
         "pluginName": "Caelestia OSD Controls",
@@ -277,7 +343,10 @@ var STRINGS = {
         "nightOff": "Poista yötila käytöstä",
         "nightUnavailableTitle": "Yötila ei ole saatavilla",
         "nightUnavailableBody": "Night Color ei ole saatavilla tässä järjestelmässä.",
-        "unknownDevice": "Tuntematon laite"
+        "unknownDevice": "Tuntematon laite",
+        "volume": "Äänenvoimakkuus",
+        "microphone": "Mikrofoni",
+        "brightness": "Kirkkaus"
     },
     "et": {
         "pluginName": "Caelestia OSD Controls",
@@ -289,7 +358,10 @@ var STRINGS = {
         "nightOff": "Keela öörežiim",
         "nightUnavailableTitle": "Öörežiim pole saadaval",
         "nightUnavailableBody": "Night Color pole selles süsteemis saadaval.",
-        "unknownDevice": "Tundmatu seade"
+        "unknownDevice": "Tundmatu seade",
+        "volume": "Helitugevus",
+        "microphone": "Mikrofon",
+        "brightness": "Heledus"
     },
     "lv": {
         "pluginName": "Caelestia OSD Controls",
@@ -301,7 +373,10 @@ var STRINGS = {
         "nightOff": "Izslēgt nakts režīmu",
         "nightUnavailableTitle": "Nakts režīms nav pieejams",
         "nightUnavailableBody": "Night Color šajā sistēmā nav pieejams.",
-        "unknownDevice": "Nezināma ierīce"
+        "unknownDevice": "Nezināma ierīce",
+        "volume": "Skaļums",
+        "microphone": "Mikrofons",
+        "brightness": "Spilgtums"
     },
     "lt": {
         "pluginName": "Caelestia OSD Controls",
@@ -313,7 +388,10 @@ var STRINGS = {
         "nightOff": "Išjungti nakties režimą",
         "nightUnavailableTitle": "Nakties režimas nepasiekiamas",
         "nightUnavailableBody": "Night Color šioje sistemoje nepasiekiamas.",
-        "unknownDevice": "Nežinomas įrenginys"
+        "unknownDevice": "Nežinomas įrenginys",
+        "volume": "Garsas",
+        "microphone": "Mikrofonas",
+        "brightness": "Ryškumas"
     },
     "is": {
         "pluginName": "Caelestia OSD Controls",
@@ -325,7 +403,10 @@ var STRINGS = {
         "nightOff": "Slökkva á næturham",
         "nightUnavailableTitle": "Næturhamur ekki tiltækur",
         "nightUnavailableBody": "Night Color er ekki tiltækt á þessu kerfi.",
-        "unknownDevice": "Óþekkt tæki"
+        "unknownDevice": "Óþekkt tæki",
+        "volume": "Hljóðstyrkur",
+        "microphone": "Hljóðnemi",
+        "brightness": "Birtustig"
     },
     "he": {
         "pluginName": "Caelestia OSD Controls",
@@ -337,7 +418,10 @@ var STRINGS = {
         "nightOff": "כיבוי מצב לילה",
         "nightUnavailableTitle": "מצב לילה אינו זמין",
         "nightUnavailableBody": "Night Color אינו זמין במערכת זו.",
-        "unknownDevice": "התקן לא ידוע"
+        "unknownDevice": "התקן לא ידוע",
+        "volume": "עוצמה",
+        "microphone": "מיקרופון",
+        "brightness": "בהירות"
     },
     "ar": {
         "pluginName": "Caelestia OSD Controls",
@@ -349,7 +433,10 @@ var STRINGS = {
         "nightOff": "إيقاف الوضع الليلي",
         "nightUnavailableTitle": "الوضع الليلي غير متاح",
         "nightUnavailableBody": "Night Color غير متاح على هذا النظام.",
-        "unknownDevice": "جهاز غير معروف"
+        "unknownDevice": "جهاز غير معروف",
+        "volume": "مستوى الصوت",
+        "microphone": "ميكروفون",
+        "brightness": "السطوع"
     },
     "fa": {
         "pluginName": "Caelestia OSD Controls",
@@ -361,7 +448,10 @@ var STRINGS = {
         "nightOff": "غیرفعال‌سازی حالت شب",
         "nightUnavailableTitle": "حالت شب در دسترس نیست",
         "nightUnavailableBody": "Night Color در این سیستم در دسترس نیست.",
-        "unknownDevice": "دستگاه ناشناس"
+        "unknownDevice": "دستگاه ناشناس",
+        "volume": "صدا",
+        "microphone": "میکروفون",
+        "brightness": "روشنایی"
     },
     "hi": {
         "pluginName": "Caelestia OSD Controls",
@@ -373,7 +463,10 @@ var STRINGS = {
         "nightOff": "नाइट मोड अक्षम करें",
         "nightUnavailableTitle": "नाइट मोड उपलब्ध नहीं है",
         "nightUnavailableBody": "इस सिस्टम पर Night Color उपलब्ध नहीं है।",
-        "unknownDevice": "अज्ञात डिवाइस"
+        "unknownDevice": "अज्ञात डिवाइस",
+        "volume": "वॉल्यूम",
+        "microphone": "माइक्रोफ़ोन",
+        "brightness": "चमक"
     },
     "th": {
         "pluginName": "Caelestia OSD Controls",
@@ -385,7 +478,10 @@ var STRINGS = {
         "nightOff": "ปิดโหมดกลางคืน",
         "nightUnavailableTitle": "โหมดกลางคืนไม่พร้อมใช้งาน",
         "nightUnavailableBody": "Night Color ไม่พร้อมใช้งานบนระบบนี้",
-        "unknownDevice": "อุปกรณ์ที่ไม่รู้จัก"
+        "unknownDevice": "อุปกรณ์ที่ไม่รู้จัก",
+        "volume": "ระดับเสียง",
+        "microphone": "ไมโครโฟน",
+        "brightness": "ความสว่าง"
     },
     "vi": {
         "pluginName": "Caelestia OSD Controls",
@@ -397,7 +493,10 @@ var STRINGS = {
         "nightOff": "Tắt chế độ ban đêm",
         "nightUnavailableTitle": "Chế độ ban đêm không khả dụng",
         "nightUnavailableBody": "Night Color không khả dụng trên hệ thống này.",
-        "unknownDevice": "Thiết bị không xác định"
+        "unknownDevice": "Thiết bị không xác định",
+        "volume": "Âm lượng",
+        "microphone": "Micrô",
+        "brightness": "Độ sáng"
     },
     "id": {
         "pluginName": "Caelestia OSD Controls",
@@ -409,7 +508,10 @@ var STRINGS = {
         "nightOff": "Nonaktifkan mode malam",
         "nightUnavailableTitle": "Mode malam tidak tersedia",
         "nightUnavailableBody": "Night Color tidak tersedia di sistem ini.",
-        "unknownDevice": "Perangkat tidak dikenal"
+        "unknownDevice": "Perangkat tidak dikenal",
+        "volume": "Volume",
+        "microphone": "Mikrofon",
+        "brightness": "Kecerahan"
     },
     "ms": {
         "pluginName": "Caelestia OSD Controls",
@@ -421,7 +523,10 @@ var STRINGS = {
         "nightOff": "Lumpuhkan mod malam",
         "nightUnavailableTitle": "Mod malam tidak tersedia",
         "nightUnavailableBody": "Night Color tidak tersedia pada sistem ini.",
-        "unknownDevice": "Peranti tidak diketahui"
+        "unknownDevice": "Peranti tidak diketahui",
+        "volume": "Kelantangan",
+        "microphone": "Mikrofon",
+        "brightness": "Kecerahan"
     },
     "zh_CN": {
         "pluginName": "Caelestia OSD Controls",
@@ -433,7 +538,10 @@ var STRINGS = {
         "nightOff": "关闭夜间模式",
         "nightUnavailableTitle": "夜间模式不可用",
         "nightUnavailableBody": "此系统上 Night Color 不可用。",
-        "unknownDevice": "未知设备"
+        "unknownDevice": "未知设备",
+        "volume": "音量",
+        "microphone": "麦克风",
+        "brightness": "亮度"
     },
     "zh_TW": {
         "pluginName": "Caelestia OSD Controls",
@@ -445,7 +553,10 @@ var STRINGS = {
         "nightOff": "關閉夜間模式",
         "nightUnavailableTitle": "夜間模式無法使用",
         "nightUnavailableBody": "此系統上無法使用 Night Color。",
-        "unknownDevice": "未知裝置"
+        "unknownDevice": "未知裝置",
+        "volume": "音量",
+        "microphone": "麥克風",
+        "brightness": "亮度"
     },
     "ja": {
         "pluginName": "Caelestia OSD Controls",
@@ -457,7 +568,10 @@ var STRINGS = {
         "nightOff": "ナイトモードを無効にする",
         "nightUnavailableTitle": "ナイトモードは利用できません",
         "nightUnavailableBody": "このシステムでは Night Color を利用できません。",
-        "unknownDevice": "不明なデバイス"
+        "unknownDevice": "不明なデバイス",
+        "volume": "音量",
+        "microphone": "マイク",
+        "brightness": "明るさ"
     },
     "ko": {
         "pluginName": "Caelestia OSD Controls",
@@ -469,7 +583,10 @@ var STRINGS = {
         "nightOff": "야간 모드 끄기",
         "nightUnavailableTitle": "야간 모드를 사용할 수 없음",
         "nightUnavailableBody": "이 시스템에서는 Night Color를 사용할 수 없습니다.",
-        "unknownDevice": "알 수 없는 장치"
+        "unknownDevice": "알 수 없는 장치",
+        "volume": "볼륨",
+        "microphone": "마이크",
+        "brightness": "밝기"
     },
     "ca": {
         "pluginName": "Caelestia OSD Controls",
@@ -481,7 +598,10 @@ var STRINGS = {
         "nightOff": "Desactiva el mode nocturn",
         "nightUnavailableTitle": "Mode nocturn no disponible",
         "nightUnavailableBody": "Night Color no està disponible en aquest sistema.",
-        "unknownDevice": "Dispositiu desconegut"
+        "unknownDevice": "Dispositiu desconegut",
+        "volume": "Volum",
+        "microphone": "Micròfon",
+        "brightness": "Brillantor"
     },
     "gl": {
         "pluginName": "Caelestia OSD Controls",
@@ -493,7 +613,10 @@ var STRINGS = {
         "nightOff": "Desactivar o modo nocturno",
         "nightUnavailableTitle": "Modo nocturno non dispoñible",
         "nightUnavailableBody": "Night Color non está dispoñible neste sistema.",
-        "unknownDevice": "Dispositivo descoñecido"
+        "unknownDevice": "Dispositivo descoñecido",
+        "volume": "Volume",
+        "microphone": "Micrófono",
+        "brightness": "Brillo"
     },
     "eu": {
         "pluginName": "Caelestia OSD Controls",
@@ -505,7 +628,10 @@ var STRINGS = {
         "nightOff": "Desgaitu gau modua",
         "nightUnavailableTitle": "Gau modua ez dago erabilgarri",
         "nightUnavailableBody": "Night Color ez dago erabilgarri sistema honetan.",
-        "unknownDevice": "Gailu ezezaguna"
+        "unknownDevice": "Gailu ezezaguna",
+        "volume": "Bolumena",
+        "microphone": "Mikrofonoa",
+        "brightness": "Distira"
     },
     "sr": {
         "pluginName": "Caelestia OSD Controls",
@@ -517,7 +643,10 @@ var STRINGS = {
         "nightOff": "Искључи ноћни режим",
         "nightUnavailableTitle": "Ноћни режим није доступан",
         "nightUnavailableBody": "Night Color није доступан на овом систему.",
-        "unknownDevice": "Непознат уређај"
+        "unknownDevice": "Непознат уређај",
+        "volume": "Јачина",
+        "microphone": "Микрофон",
+        "brightness": "Осветљеност"
     },
     "hr": {
         "pluginName": "Caelestia OSD Controls",
@@ -529,7 +658,10 @@ var STRINGS = {
         "nightOff": "Isključi noćni način rada",
         "nightUnavailableTitle": "Noćni način rada nije dostupan",
         "nightUnavailableBody": "Night Color nije dostupan na ovom sustavu.",
-        "unknownDevice": "Nepoznat uređaj"
+        "unknownDevice": "Nepoznat uređaj",
+        "volume": "Glasnoća",
+        "microphone": "Mikrofon",
+        "brightness": "Svjetlina"
     },
     "sl": {
         "pluginName": "Caelestia OSD Controls",
@@ -541,7 +673,10 @@ var STRINGS = {
         "nightOff": "Izklopi nočni način",
         "nightUnavailableTitle": "Nočni način ni na voljo",
         "nightUnavailableBody": "Night Color v tem sistemu ni na voljo.",
-        "unknownDevice": "Neznana naprava"
+        "unknownDevice": "Neznana naprava",
+        "volume": "Glasnost",
+        "microphone": "Mikrofon",
+        "brightness": "Svetlost"
     },
     "mk": {
         "pluginName": "Caelestia OSD Controls",
@@ -553,7 +688,10 @@ var STRINGS = {
         "nightOff": "Исклучи ноќен режим",
         "nightUnavailableTitle": "Ноќниот режим не е достапен",
         "nightUnavailableBody": "Night Color не е достапен на овој систем.",
-        "unknownDevice": "Непозната направа"
+        "unknownDevice": "Непозната направа",
+        "volume": "Јачина",
+        "microphone": "Микрофон",
+        "brightness": "Осветленост"
     },
     "sq": {
         "pluginName": "Caelestia OSD Controls",
@@ -565,7 +703,10 @@ var STRINGS = {
         "nightOff": "Çaktivizo modalitetin e natës",
         "nightUnavailableTitle": "Modaliteti i natës nuk është i disponueshëm",
         "nightUnavailableBody": "Night Color nuk është i disponueshëm në këtë sistem.",
-        "unknownDevice": "Pajisje e panjohur"
+        "unknownDevice": "Pajisje e panjohur",
+        "volume": "Volumi",
+        "microphone": "Mikrofoni",
+        "brightness": "Ndriçimi"
     },
     "ka": {
         "pluginName": "Caelestia OSD Controls",
@@ -577,7 +718,10 @@ var STRINGS = {
         "nightOff": "ღამის რეჟიმის გამორთვა",
         "nightUnavailableTitle": "ღამის რეჟიმი მიუწვდომელია",
         "nightUnavailableBody": "Night Color მიუწვდომელია ამ სისტემაში.",
-        "unknownDevice": "უცნობი მოწყობილობა"
+        "unknownDevice": "უცნობი მოწყობილობა",
+        "volume": "ხმის დონე",
+        "microphone": "მიკროფონი",
+        "brightness": "სიკაშკაშე"
     },
     "hy": {
         "pluginName": "Caelestia OSD Controls",
@@ -589,7 +733,10 @@ var STRINGS = {
         "nightOff": "Անջատել գիշերային ռեժիմը",
         "nightUnavailableTitle": "Գիշերային ռեժիմը հասանելի չէ",
         "nightUnavailableBody": "Night Color-ը հասանելի չէ այս համակարգում։",
-        "unknownDevice": "Անհայտ սարք"
+        "unknownDevice": "Անհայտ սարք",
+        "volume": "Ձայնի բարձրություն",
+        "microphone": "Խոսափող",
+        "brightness": "Պայծառություն"
     },
     "az": {
         "pluginName": "Caelestia OSD Controls",
@@ -601,7 +748,10 @@ var STRINGS = {
         "nightOff": "Gecə rejimini deaktivləşdir",
         "nightUnavailableTitle": "Gecə rejimi mövcud deyil",
         "nightUnavailableBody": "Night Color bu sistemdə mövcud deyil.",
-        "unknownDevice": "Naməlum cihaz"
+        "unknownDevice": "Naməlum cihaz",
+        "volume": "Səs səviyyəsi",
+        "microphone": "Mikrofon",
+        "brightness": "Parlaqlıq"
     },
     "kk": {
         "pluginName": "Caelestia OSD Controls",
@@ -613,7 +763,10 @@ var STRINGS = {
         "nightOff": "Түнгі режимді өшіру",
         "nightUnavailableTitle": "Түнгі режим қолжетімсіз",
         "nightUnavailableBody": "Night Color бұл жүйеде қолжетімсіз.",
-        "unknownDevice": "Белгісіз құрылғы"
+        "unknownDevice": "Белгісіз құрылғы",
+        "volume": "Дыбыс деңгейі",
+        "microphone": "Микрофон",
+        "brightness": "Жарықтық"
     },
     "uz": {
         "pluginName": "Caelestia OSD Controls",
@@ -625,7 +778,10 @@ var STRINGS = {
         "nightOff": "Tungi rejimni o'chirish",
         "nightUnavailableTitle": "Tungi rejim mavjud emas",
         "nightUnavailableBody": "Night Color bu tizimda mavjud emas.",
-        "unknownDevice": "Noma'lum qurilma"
+        "unknownDevice": "Noma'lum qurilma",
+        "volume": "Ovoz balandligi",
+        "microphone": "Mikrofon",
+        "brightness": "Yorqinlik"
     }
 };
 
