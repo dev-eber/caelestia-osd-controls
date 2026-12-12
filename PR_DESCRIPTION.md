@@ -22,10 +22,11 @@ is documented but not required for the store install.
 - `python scripts/validate.py` — **OK: 10 plugin(s) validated**.
 - `python scripts/check-i18n.py` — **OK: 52 languages x 13 keys, 0 missing**.
 - `python scripts/check_safety.py` — no findings for this plugin.
-- Live test on Caelestia 2.8.0: bar widget registered, popout opened, sliders
-  dragged, output/input menus opened, theme and night mode toggled.
-  No `createObject failed`, `Required property`, or QML syntax errors in
-  `journalctl --user -u caelestia-shell`.
+- Live test on Caelestia 2.8.0: the bar widget registered and rendered, the
+  popout source loaded without QML errors, and `LANG=de_DE.UTF-8` produced the
+  German tooltip (`Ausgabegerät`). No `createObject failed`, `Required
+  property`, or QML syntax errors in `journalctl --user -u caelestia-shell`.
+  Pointer-level interaction is left for the reviewer/author's manual pass.
 
 ### Requirements
 
