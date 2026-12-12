@@ -1,0 +1,37 @@
+{
+  "id": "caelestia-osd-controls",
+  "name": "Caelestia OSD Controls",
+  "description": "Material controls for the Caelestia OSD: volume and output picker, microphone and input picker, brightness, theme and night mode. Requires the OSD core hooks documented in the README.",
+  "version": "1.0.0",
+  "type": "quickshell",
+  "author": {
+    "name": "dev-eber",
+    "url": "https://github.com/dev-eber"
+  },
+  "license": "MIT",
+  "icon": "tune",
+  "mediaurl": "docs/screenshots/en/output-menu.png",
+  "screenshots": [
+    "docs/screenshots/en/output.png",
+    "docs/screenshots/en/output-menu.png",
+    "docs/screenshots/en/mic.png",
+    "docs/screenshots/en/mic-menu.png",
+    "docs/screenshots/en/brightness.png"
+  ],
+  "keywords": [
+    "osd",
+    "audio",
+    "volume",
+    "microphone",
+    "brightness",
+    "theme",
+    "night-mode",
+    "material"
+  ],
+  "homepage": "https://github.com/dev-eber/caelestia-osd-controls",
+  "repository": "https://github.com/dev-eber/caelestia-osd-controls",
+  "shell-compat": {
+    "min": "2.8.0"
+  },
+  "restart": true
+}
